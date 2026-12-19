@@ -1,7 +1,1 @@
-{
-  "bounty": "u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65",
-  "bountyUrl": "https://make.fun/bounty/u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65",
-  "repo": "zhinian1210/makefun-funniest-excuse-missing-meeting",
-  "entryFile": "main.py",
-  "transcript": "session.md"
-}
+{"command":"python3 main.py","competition":"u-kiencx-the-funniest-excuse-for-missing-a-meeting-eab4cd65","entrypoint":"main.py","language":"python3"}
